@@ -1,0 +1,15 @@
+{
+  "app": {
+    "bundleName": "com.etspworks.Jami.hmos",
+    "vendor": "etspworks",
+    "versionCode": 1000000,
+    "versionName": "1.0.0",
+    "buildVersion": "1",
+    "icon": "$media:layered_image",
+    "label": "$string:app_name",
+    // Text follows the SYSTEM font size. Without this tag fontSizeScale defaults to
+    // nonFollowSystem, so the app ignores the setting - a regression against BOTH source
+    // platforms (Android sp, iOS Dynamic Type scale by default).
+    "configuration": "$profile:configuration"
+  }
+}
